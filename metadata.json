@@ -1,0 +1,6 @@
+{
+  "name": "IF10",
+  "description": "IF10.ai — RPG worldbuilding and character roleplay studio with local database, custom chat themes, and home customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
